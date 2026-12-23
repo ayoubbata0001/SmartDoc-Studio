@@ -1,0 +1,11 @@
+opencv-python==4.12.0.88
+numpy>=2,<2.3
+fastapi
+uvicorn
+python-multipart
+pydantic>=2
+Pillow
+reportlab
+python-docx
+httpx
+pytest
